@@ -1,0 +1,67 @@
+:root {
+  font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #243229;
+  background: #f5f6f3;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, textarea { font: inherit; }
+button, a, textarea { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+button:focus-visible, a:focus-visible, textarea:focus-visible { outline: 3px solid #589b77; outline-offset: 3px; }
+.shell { max-width: 1160px; margin: 0 auto; padding: 52px 28px 28px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .16em; color: #697c6d; margin: 0 0 12px; }
+h1 { font-size: clamp(24px, 4vw, 34px); letter-spacing: -.04em; margin: 0 0 12px; }
+.muted, .footer { color: #69736d; font-size: 14px; line-height: 1.7; }
+.current { border: 1px solid #d7e1d9; border-radius: 8px; padding: 10px 14px; font-size: 13px; white-space: nowrap; background: #edf2ed; }
+.navigation { display: flex; gap: 8px; margin: 30px 0 20px; border-bottom: 1px solid #dce2db; }
+.navigation a { color: #68746b; text-decoration: none; padding: 12px 18px; border-bottom: 2px solid transparent; }
+.navigation a.router-link-active { color: #236345; border-color: #236345; font-weight: 600; }
+.content { display: grid; grid-template-columns: .85fr 1.15fr; align-items: start; gap: 22px; }
+.page-card, .ai-card { border: 1px solid #dfe5de; border-radius: 12px; background: white; padding: 28px; min-width: 0; }
+.page-card { min-height: 310px; }
+.page-card h2 { font-size: 30px; margin: 28px 0 12px; }
+.route-path { color: #397453; background: #eff5ef; padding: 5px 9px; border-radius: 5px; font-size: 13px; }
+.description { color: #5d6a60; line-height: 1.9; margin: 28px 0; }
+.page-note { color: #7a817b; font-size: 12px; line-height: 1.8; border-top: 1px solid #edf0eb; padding-top: 16px; }
+.panel-heading, .history-heading, .form-actions, .entry-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.panel-heading h2 { font-size: 19px; margin: 0; }
+.badge { font-size: 11px; color: #775c2f; background: #faf1df; padding: 5px 8px; border-radius: 5px; }
+.badge.ready { color: #246345; background: #eaf3ec; }
+.config-message { font-size: 12px; color: #707970; line-height: 1.7; margin: 12px 0 22px; overflow-wrap: anywhere; }
+.input-label { display: block; font-size: 13px; margin-bottom: 9px; }
+textarea { width: 100%; resize: vertical; min-height: 96px; max-height: 260px; border: 1px solid #cdd8cd; border-radius: 7px; padding: 12px; line-height: 1.6; color: #243229; background: #fbfcfa; }
+.form-actions { margin-top: 12px; flex-wrap: wrap; }
+.hint { font-size: 11px; color: #7b847d; flex: 1 1 180px; line-height: 1.6; }
+.primary, .secondary { border: 0; border-radius: 6px; padding: 10px 15px; }
+.primary { color: white; background: #286547; }
+.secondary { color: #526455; background: #edf1eb; }
+.examples { display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0 24px; }
+.example { background: #f5f7f3; color: #566b59; border: 1px solid #e4e9e0; border-radius: 5px; padding: 6px 9px; font-size: 11px; }
+.history-heading { border-top: 1px solid #edf0eb; padding-top: 20px; }
+.history-heading h3 { font-size: 13px; margin: 0; }
+.text-button { border: 0; background: transparent; color: #758076; font-size: 12px; }
+.empty { color: #869087; font-size: 12px; line-height: 1.8; margin-bottom: 0; }
+.history { list-style: none; padding: 0; max-height: 420px; overflow: auto; margin-bottom: 0; }
+.history-entry { padding: 15px 0; border-bottom: 1px solid #edf0eb; }
+.entry-top { align-items: baseline; }
+.entry-top strong { font-size: 13px; overflow-wrap: anywhere; }
+.entry-top span { font-size: 11px; color: #8a948b; white-space: nowrap; }
+.entry-result { font-size: 13px; color: #2d754b; line-height: 1.7; overflow-wrap: anywhere; }
+.error, .failed .entry-result { color: #a44035; font-size: 13px; line-height: 1.7; }
+summary { color: #778278; font-size: 11px; cursor: pointer; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f5f7f3; padding: 10px; font-size: 11px; border-radius: 5px; }
+.footer { font-size: 12px; margin-top: 24px; }
+@media (max-width: 760px) {
+  .shell { padding: 28px 16px; }
+  .header { align-items: start; flex-direction: column; gap: 12px; }
+  .content { grid-template-columns: 1fr; }
+  .page-card { min-height: auto; }
+  .page-card h2 { margin-top: 12px; }
+  .page-card, .ai-card { padding: 22px; }
+  .navigation a { padding: 12px; font-size: 14px; }
+}
+

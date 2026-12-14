@@ -1,0 +1,28 @@
+{
+  "name": "ai-route-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/index.mjs",
+    "build": "vue-tsc --noEmit && vite build",
+    "start": "node --env-file-if-exists=.env server/index.mjs --production",
+    "test": "node --test server/app.test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.3.0",
+    "vue-tsc": "^3.1.0"
+  }
+}
+
